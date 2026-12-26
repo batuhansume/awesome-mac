@@ -1,7 +1,7 @@
 <div align="center" markdown="1">
   <sup>Special thanks to:</sup>
   <br>
-  <br>
+  <br>.
 
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
